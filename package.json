@@ -1,0 +1,11 @@
+{
+  "name": "agents-best-practices-skill-docs",
+  "private": true,
+  "description": "Markdown lint for the agents-best-practices-skill pack.",
+  "scripts": {
+    "lint:md": "markdownlint-cli2"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}

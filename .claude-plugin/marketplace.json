@@ -1,0 +1,11 @@
+{
+  "name": "agents-best-practices-skill",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "agents-best-practices-skill",
+      "source": "./",
+      "description": "Compact, pinned guidance for designing and auditing tool-using and coding agent harnesses."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "agents-best-practices-skill",
+  "version": "0.1.0",
+  "description": "Compact, pinned guidance for designing and auditing tool-using and coding agent harnesses.",
+  "author": { "name": "NHTanvir" },
+  "license": "MIT",
+  "skills": "./skills/"
+}
